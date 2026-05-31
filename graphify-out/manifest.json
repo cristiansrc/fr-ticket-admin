@@ -1,0 +1,582 @@
+{
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/next.config.mjs": {
+    "mtime": 1779895041.2650099,
+    "ast_hash": "de2337738333ae69043e2be0b26f01ea",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/package.json": {
+    "mtime": 1779895041.265863,
+    "ast_hash": "a9a19699c2b1d33dd4949ed91f375136",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/postcss.config.mjs": {
+    "mtime": 1779895041.265889,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/tsconfig.json": {
+    "mtime": 1779895041.2691805,
+    "ast_hash": "844c43d6d86a88fb3e792e34e4fe7a68",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/_refine_context.tsx": {
+    "mtime": 1779895041.2659228,
+    "ast_hash": "12619a1903a2d1c9d55c70aae232d693",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/layout.tsx": {
+    "mtime": 1779895041.2662604,
+    "ast_hash": "d68086413ae568b65ab82833a803a7c7",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/not-found.tsx": {
+    "mtime": 1779895041.2663424,
+    "ast_hash": "e8dc1550b6fcc6eddd0bdfabb9c4f3b8",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/page.tsx": {
+    "mtime": 1779895041.2663424,
+    "ast_hash": "8dce79edfa611b7f060c0538e499cc57",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/events/layout.tsx": {
+    "mtime": 1779895041.266048,
+    "ast_hash": "bd94169a96c61fe0010c856fee8d6e21",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/events/page.tsx": {
+    "mtime": 1779895041.266048,
+    "ast_hash": "d7968d2bc1976f94ffe88b146682f741",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/events/create/page.tsx": {
+    "mtime": 1779895041.2659647,
+    "ast_hash": "924037c0db693271346639cf9ee406aa",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/events/edit/[id]/page.tsx": {
+    "mtime": 1779895041.266048,
+    "ast_hash": "d9688e4b0cfccabe3b0b51f53ea47a3e",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/events/show/[id]/page.tsx": {
+    "mtime": 1779895041.266171,
+    "ast_hash": "1dd585e77e37e1891f21709d6f07c544",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/login/page.tsx": {
+    "mtime": 1779895041.2663124,
+    "ast_hash": "0b2f9c9f9a04e3bb2d2cfef800f61e39",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/users/layout.tsx": {
+    "mtime": 1779895041.2664833,
+    "ast_hash": "bd94169a96c61fe0010c856fee8d6e21",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/users/page.tsx": {
+    "mtime": 1779895041.2664833,
+    "ast_hash": "d1fa49aadaf8cb8f2fc21bfdea5d5d09",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/users/create/page.tsx": {
+    "mtime": 1779895041.2663913,
+    "ast_hash": "d4513492c91f61b35cdfde24217bc35d",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/users/edit/[id]/page.tsx": {
+    "mtime": 1779895041.2664833,
+    "ast_hash": "5354183230b4ab2bafd1b330c8acdf13",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/app/users/show/[id]/page.tsx": {
+    "mtime": 1779895041.2667994,
+    "ast_hash": "1d8c24e3e2fce4293d2527ecdf829610",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/buttons/clone.tsx": {
+    "mtime": 1779895041.2668707,
+    "ast_hash": "3d26b78584db05d7439069e360da5340",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/buttons/create.tsx": {
+    "mtime": 1779895041.2669222,
+    "ast_hash": "7fec9c8044f60e66c3f8f2ae128159d6",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/buttons/delete.tsx": {
+    "mtime": 1779895041.2669222,
+    "ast_hash": "b25d8924fc679d66ccc7f8ee907e45e0",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/buttons/edit.tsx": {
+    "mtime": 1779895041.2669222,
+    "ast_hash": "d3b95cdf93c98d15f8a85c127a791b5b",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/buttons/list.tsx": {
+    "mtime": 1779895041.2669828,
+    "ast_hash": "5b46833ac6ecaf0c62264793ae52e1df",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/buttons/refresh.tsx": {
+    "mtime": 1779895041.2669828,
+    "ast_hash": "c2a8a04f0a772bdb6bcd92cb0570081e",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/buttons/show.tsx": {
+    "mtime": 1779895041.2670305,
+    "ast_hash": "43f2432f01fb6494e6552047c435ac9a",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/data-table/data-table-filter.tsx": {
+    "mtime": 1779895041.2670305,
+    "ast_hash": "5fd0ae937c308b438d627d68928e626e",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/data-table/data-table-pagination.tsx": {
+    "mtime": 1779895041.2671201,
+    "ast_hash": "9be75e6c4b6af41d5aa60f9d915ffc28",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/data-table/data-table-sorter.tsx": {
+    "mtime": 1779895041.2671201,
+    "ast_hash": "a6d1dd52da5e507ce4c668bd456cf0a0",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/data-table/data-table.tsx": {
+    "mtime": 1779895041.2671201,
+    "ast_hash": "0383289512328ad7e4cd8721f95806ff",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/form/sign-in-form.tsx": {
+    "mtime": 1779895041.2672536,
+    "ast_hash": "85ca72cc67b68dce1bf8ac88d846d149",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/form/sign-up-form.tsx": {
+    "mtime": 1779895041.2672536,
+    "ast_hash": "db4aa3125e4d49e49439212a08fbe013",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/layout/breadcrumb.tsx": {
+    "mtime": 1779895041.2672536,
+    "ast_hash": "e2da2e0674ffa05507f3199279315f36",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/layout/error-component.tsx": {
+    "mtime": 1779895041.2673373,
+    "ast_hash": "cbd38e500ccdc453be516fafeac496ff",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/layout/header.tsx": {
+    "mtime": 1779895041.2673655,
+    "ast_hash": "5e11252052ec5ac7be29fb8cdf27d9b5",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/layout/layout.tsx": {
+    "mtime": 1779895041.2673655,
+    "ast_hash": "7427072c21fb90eb6c08d9f3e21f2c76",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/layout/loading-overlay.tsx": {
+    "mtime": 1779895041.2673655,
+    "ast_hash": "7bb50b13ec3f67b55bb520bca0020ebf",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/layout/sidebar.tsx": {
+    "mtime": 1779895041.2673655,
+    "ast_hash": "cdc3bffd6c931a1985b28c22dc5c57ea",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/layout/user-avatar.tsx": {
+    "mtime": 1779895041.2674694,
+    "ast_hash": "924dc7d2868635efc52212978a28d1d2",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/layout/user-info.tsx": {
+    "mtime": 1779895041.2674894,
+    "ast_hash": "4d1e6c900d7d25df23ce928af18ba948",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/notification/toaster.tsx": {
+    "mtime": 1779895041.2674894,
+    "ast_hash": "9afe982ba731d34e3139c071addff896",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/notification/undoable-notification.tsx": {
+    "mtime": 1779895041.267542,
+    "ast_hash": "413710ca1bede93252f2e35aa78df5a4",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/notification/use-notification-provider.tsx": {
+    "mtime": 1779895041.267542,
+    "ast_hash": "f411dd19cc1260356e63f82bd267fb9d",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/theme/theme-provider.tsx": {
+    "mtime": 1779895041.267542,
+    "ast_hash": "7496f8b78d5b39e5e107b59dda50104e",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/theme/theme-select.tsx": {
+    "mtime": 1779895041.2676218,
+    "ast_hash": "b81b6e10d63fb6a6f8386b87b621e834",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/theme/theme-toggle.tsx": {
+    "mtime": 1779895041.2676218,
+    "ast_hash": "e49e9915a06cb8910a8edf78bd18533a",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/views/create-view.tsx": {
+    "mtime": 1779895041.2676218,
+    "ast_hash": "9a3d74405252f9efd40f1e7dfbcf54cf",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/views/edit-view.tsx": {
+    "mtime": 1779895041.2677019,
+    "ast_hash": "ec2c2956b27ca0e56ecdf43d144f993d",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/views/list-view.tsx": {
+    "mtime": 1779895041.2677019,
+    "ast_hash": "8e834ace9bf92c02b8189a4eeac2d8c8",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/refine-ui/views/show-view.tsx": {
+    "mtime": 1779895041.2677019,
+    "ast_hash": "a5da15e128a18c5b532c64173bb999cc",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/accordion.tsx": {
+    "mtime": 1779895041.2677019,
+    "ast_hash": "9f66f82578841431ba0797bc2b77a2ed",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/alert-dialog.tsx": {
+    "mtime": 1779895041.2678251,
+    "ast_hash": "0679e331581c5679c4ac495d495c0e7c",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/alert.tsx": {
+    "mtime": 1779895041.2678251,
+    "ast_hash": "54dba7eda70ac4227d315bc351980376",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/aspect-ratio.tsx": {
+    "mtime": 1779895041.267893,
+    "ast_hash": "7abbbe7b04b98a307c559cfb5e301b34",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/avatar.tsx": {
+    "mtime": 1779895041.267893,
+    "ast_hash": "51e8f4695216073eacc3056d0ebd6fd7",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/badge.tsx": {
+    "mtime": 1779895041.2679374,
+    "ast_hash": "310eafaf4b0dcb9b89e6ae822a99a44f",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/breadcrumb.tsx": {
+    "mtime": 1779895041.2679567,
+    "ast_hash": "4a27b9bc5d1d5cab3f0c2a0b6355c6aa",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/button.tsx": {
+    "mtime": 1779895041.2679813,
+    "ast_hash": "81cdb461534cc218b55d0d1c55cb2612",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/calendar.tsx": {
+    "mtime": 1779895041.2680027,
+    "ast_hash": "fbc354759ada622fbd2b98fc9716a7ca",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/card.tsx": {
+    "mtime": 1779895041.2680256,
+    "ast_hash": "30fbd718a59d007b8ee96faed8001d87",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/carousel.tsx": {
+    "mtime": 1779895041.2680256,
+    "ast_hash": "3887d19c1aa492ecdc6358cb5a6bfe01",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/chart.tsx": {
+    "mtime": 1779895041.2680724,
+    "ast_hash": "866b557d36f68eb5ec96f0d9ef0a0b69",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/checkbox.tsx": {
+    "mtime": 1779895041.268105,
+    "ast_hash": "45f3690e9b7271f6b4678b7d00ff9b39",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/collapsible.tsx": {
+    "mtime": 1779895041.268124,
+    "ast_hash": "82b003bc9e5a5da4547442eca7a6e954",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/command.tsx": {
+    "mtime": 1779895041.2681432,
+    "ast_hash": "adeae904247700b758d3d8f4a0dfb3d7",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/context-menu.tsx": {
+    "mtime": 1779895041.2681432,
+    "ast_hash": "a7cc37fd86c8a0c03a7ccd83759823f8",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/dialog.tsx": {
+    "mtime": 1779895041.268211,
+    "ast_hash": "099f1732e8b4e99c87d3aa6e5e0b1014",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/drawer.tsx": {
+    "mtime": 1779895041.26823,
+    "ast_hash": "169927c5b7b15d0a3f2f80bbdfa2c2f7",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/dropdown-menu.tsx": {
+    "mtime": 1779895041.2682526,
+    "ast_hash": "72080e3a7319d5f16580c0dc1250dfab",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/form.tsx": {
+    "mtime": 1779895041.268274,
+    "ast_hash": "f2fd862779776383131cd181c0e0db0e",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/hover-card.tsx": {
+    "mtime": 1779895041.2682962,
+    "ast_hash": "8eaf960eef0a1519207ce8a2a5c4c0aa",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/input-otp.tsx": {
+    "mtime": 1779895041.2683227,
+    "ast_hash": "cc0cff92a50b467a957475b16722a521",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/input.tsx": {
+    "mtime": 1779895041.268344,
+    "ast_hash": "1d89988302d97b74b6b01fbcc640a381",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/label.tsx": {
+    "mtime": 1779895041.2683651,
+    "ast_hash": "35fc18cb2b9fb97d34b0620690f9a083",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/menubar.tsx": {
+    "mtime": 1779895041.2683868,
+    "ast_hash": "c3cc3a7b3b35183a7535ec87433bca62",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/navigation-menu.tsx": {
+    "mtime": 1779895041.2684066,
+    "ast_hash": "adbf8e5128319cfb4e053aa0dcec21eb",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/pagination.tsx": {
+    "mtime": 1779895041.2684338,
+    "ast_hash": "f08ece1790fa35f1955655ade360a6de",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/popover.tsx": {
+    "mtime": 1779895041.2684553,
+    "ast_hash": "539b42f71cb5ab83048ad0499652dd25",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/progress.tsx": {
+    "mtime": 1779895041.2684739,
+    "ast_hash": "8a55d0202c6a8af1878add428a9a42d7",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/radio-group.tsx": {
+    "mtime": 1779895041.2684941,
+    "ast_hash": "9a6ea0dd898c814e58cfdc6427ecd108",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/resizable.tsx": {
+    "mtime": 1779895041.268511,
+    "ast_hash": "6e5165ebfed685001defed8e27cc831f",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/rich-text-editor.tsx": {
+    "mtime": 1779895041.2685373,
+    "ast_hash": "6f0e19728416764b55558cb10d234cd6",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/scroll-area.tsx": {
+    "mtime": 1779895041.2685754,
+    "ast_hash": "92ed54101deb8e43d827d4071c8ece64",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/select.tsx": {
+    "mtime": 1779895041.2685754,
+    "ast_hash": "fa83ca96d442bf3e70a4cb1c1e83c3ce",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/separator.tsx": {
+    "mtime": 1779895041.2686493,
+    "ast_hash": "f98630769e5503915568d7d24dd80791",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/sheet.tsx": {
+    "mtime": 1779895041.2686493,
+    "ast_hash": "cf76d604fcdec1df1f0f505a8c64b970",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/sidebar.tsx": {
+    "mtime": 1779895041.2686908,
+    "ast_hash": "d00bfd9c2d0fe4846f32e935063df7d0",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/skeleton.tsx": {
+    "mtime": 1779895041.2687433,
+    "ast_hash": "6da3e59043b0ae683f9302d318d19d16",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/slider.tsx": {
+    "mtime": 1779895041.2687433,
+    "ast_hash": "49a208ac0718a9a078c7c0d523d1c490",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/sonner.tsx": {
+    "mtime": 1779895041.26879,
+    "ast_hash": "5bb91a4f47875adc8de152633c43d69d",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/switch.tsx": {
+    "mtime": 1779895041.2688148,
+    "ast_hash": "e5e5bc8dea7a6e0d0c54670396442f28",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/table.tsx": {
+    "mtime": 1779895041.2688148,
+    "ast_hash": "1a1ed065825bcceaf3c70a541ba28e59",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/tabs.tsx": {
+    "mtime": 1779895041.2688565,
+    "ast_hash": "78d2a0b0fa39c6c54865d01d45404c4e",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/textarea.tsx": {
+    "mtime": 1779895041.268878,
+    "ast_hash": "64bf215e8c09dc41ad79de45fc5dbecd",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/toggle-group.tsx": {
+    "mtime": 1779895041.2689004,
+    "ast_hash": "2cb45464f7b50f91694275eeb99f7f68",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/toggle.tsx": {
+    "mtime": 1779895041.2689004,
+    "ast_hash": "d3555ebb9a1137a4e7b1d4d4772ec68a",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/components/ui/tooltip.tsx": {
+    "mtime": 1779895041.2689438,
+    "ast_hash": "ef11ab42a8e504522dcf2d95bd966532",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/hooks/use-mobile.ts": {
+    "mtime": 1779895041.2689438,
+    "ast_hash": "6f37ecd1d1ecf6e08134dbb822bab833",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/lib/utils.ts": {
+    "mtime": 1779895041.2689438,
+    "ast_hash": "4cef8c99cebacf764fabb34569fbfdaa",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/lib/api-error.ts": {
+    "mtime": 1780247125.5398,
+    "ast_hash": "7fd8228572a7c7b5f3b244359ccefe5f",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/lib/error-messages.ts": {
+    "mtime": 1780247129.3908179,
+    "ast_hash": "8c3ea3fc4255f4c10d8f6f319d7827df",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/providers/auth-provider/auth-provider.client.ts": {
+    "mtime": 1780247166.1909895,
+    "ast_hash": "c365481ef0e3475c992146aaa39d057a",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/providers/auth-provider/auth-provider.server.ts": {
+    "mtime": 1779895041.2690785,
+    "ast_hash": "92ea1c23d45e027e566bcd65ad90c6ba",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/providers/data-provider/events.ts": {
+    "mtime": 1780247157.975951,
+    "ast_hash": "d9eb0ac686016024694dd3ec8ae2ab4f",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/providers/data-provider/users.ts": {
+    "mtime": 1780247161.3279667,
+    "ast_hash": "db942a9599cea873730498b97c6123dc",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/providers/devtools/index.tsx": {
+    "mtime": 1779895041.2691805,
+    "ast_hash": "fefbf961edb67040bf48cb4eb0bb0055",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/providers/i18n/es.ts": {
+    "mtime": 1780247116.3027577,
+    "ast_hash": "0e1e95851dac087be639c0d82f51660a",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/src/types/api-error.ts": {
+    "mtime": 1780247202.0011601,
+    "ast_hash": "c12c3f8d5e6666ef63634b1dfc42827a",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/.claude/settings.json": {
+    "mtime": 1780257845.793084,
+    "ast_hash": "87f0d903477984d0587a02f8fe185263",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/README.md": {
+    "mtime": 1779895041.2649772,
+    "ast_hash": "9a2bcbea6d23fc3093c131f7e6d5ddd4",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/CLAUDE.md": {
+    "mtime": 1780257845.7930005,
+    "ast_hash": "82efb97a359f5c7290bf2513d14686be",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/docs/specs/increments/001-api-error-response-alignment.md": {
+    "mtime": 1780243131.5630178,
+    "ast_hash": "4906b1d0c56a0f83615cb6cfec6904ac",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/docs/specs/.working/api-error-response-alignment-sdd-context.md": {
+    "mtime": 1780247272.424505,
+    "ast_hash": "e792bf46edf6f157ab53ae57fc6ca4b0",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/docs/specs/tasks/api-error-response-alignment-task-board.md": {
+    "mtime": 1780247269.5904908,
+    "ast_hash": "c90b88ec0191330e61e1e522f79a6e1b",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/.claude/CLAUDE.md": {
+    "mtime": 1780257845.7929006,
+    "ast_hash": "db73b0edd7ffbc61ceac177130730865",
+    "semantic_hash": ""
+  },
+  "/home/cristiansrc/Documentos/Proyectos/ticket-worskpace/projects/fr-ticket-admin/.claude/skills/graphify/SKILL.md": {
+    "mtime": 1780257845.7927544,
+    "ast_hash": "5ae00786ea53e4d944ab70abe11eedd1",
+    "semantic_hash": ""
+  }
+}

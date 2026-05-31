@@ -1,0 +1,58 @@
+const es = {
+  buttons: {
+    create: "Crear",
+    save: "Guardar",
+    logout: "Cerrar sesión",
+    delete: "Eliminar",
+    edit: "Editar",
+    cancel: "Cancelar",
+    confirm: "¿Estás seguro?",
+    filter: "Filtrar",
+    clear: "Limpiar",
+    refresh: "Actualizar",
+    show: "Ver",
+    undo: "Deshacer",
+    import: "Importar",
+    clone: "Clonar",
+    list: "Listado",
+    notAccessTitle: "No tienes permiso para acceder",
+  },
+  notifications: {
+    success: "Operación exitosa",
+    error: "Error (código: {{statusCode}})",
+    undoable: "Tienes {{seconds}} segundos para deshacer",
+    createSuccess: "{{resource}} creado correctamente",
+    createError: "Error al crear {{resource}} (código: {{statusCode}})",
+    deleteSuccess: "{{resource}} eliminado correctamente",
+    deleteError: "Error al eliminar {{resource}} (código: {{statusCode}})",
+    editSuccess: "{{resource}} editado correctamente",
+    editError: "Error al editar {{resource}} (código: {{statusCode}})",
+    importProgress: "Importando: {{processed}}/{{total}}",
+  },
+  loading: "Cargando",
+  warnWhenUnsavedChanges: "¿Seguro que quieres salir? Tienes cambios sin guardar.",
+  table: {
+    actions: "Acciones",
+  },
+  errors: {
+    validation_error: "La solicitud contiene campos inválidos.",
+    authentication_required: "Autenticación requerida.",
+    token_expired: "Tu sesión ha expirado. Inicia sesión nuevamente.",
+    token_invalid: "Token de autenticación inválido.",
+    access_denied: "No tienes permisos para esta acción.",
+    entity_not_found: "El recurso solicitado no existe.",
+    insufficient_stock: "No hay stock disponible en la ubicación seleccionada.",
+    internal_error: "Ocurrió un error inesperado. Intente más tarde.",
+    unknown: "Ocurrió un error (código: {{code}}).",
+  },
+  pages: {
+    error: {
+      info: "Es posible que hayas olvidado agregar el componente {{action}} al recurso {{resource}}.",
+      "404": "Lo sentimos, la página que visitaste no existe.",
+      resource404: "¿Estás seguro de que has creado el recurso {{resource}}?",
+      backHome: "Volver al inicio",
+    },
+  },
+};
+
+export default es;
